@@ -1,0 +1,69 @@
+/* Global */
+
+body { /* Stilar som gäller för hela dokumentets body */
+    font-family: Arial, sans-serif; /* Typsnitt för hela sidan */
+    margin: 0; /* Tar bort webbläsarens standardmarginal */
+    padding: 0; /* Tar bort webbläsarens standardpadding */
+    line-height: 1.6; /* Avstånd mellan rader */
+    color: #333; /* Standard textfärg */
+    background-color: #f6f6f6; /* Bakgrundsfärg för sidan */
+} /* Slut på body */
+
+header, .section { /* Gäller både header och section-element */
+    max-width: 800px; /* Maximal bredd */
+    margin: 1rem auto; /* Centrerar horisontellt med marginal */
+    padding: 1rem 1.5rem; /* Inre marginal */
+    background: #fff; /* Vit bakgrund */
+    border-radius: 8px; /* Rundade hörn */
+} /* Slut på header, .section */
+
+/* Header */ /* Kommentar: stilar för header */
+
+.header { /* Header-klass */
+    text-align: center; /* Centrerar innehållet */
+    background: #D3D3D3; /* Ljusgrå bakgrund */
+    color: #0d0d0d; /* Mörk textfärg */
+    padding: 2rem 1rem; /* Inre utrymme */
+    border-radius: 0 0 8px 8px; /* Rundade hörn längst ner */
+} /* Slut på .header */
+
+.header h1 { /* Rubrik i header */
+    margin: 0.2rem; /* Liten marginal runt rubriken */
+    font-size: 2.2rem; /* Stor textstorlek */
+} /* Slut på .header h1 */
+
+.header .title { /* Titeltext i header */
+    font-size: 1.2rem; /* Textstorlek */
+    margin-bottom: 0.5rem; /* Avstånd nedåt */
+} /* Slut på .header .title */
+
+/* Sections */ /* Kommentar: stilar för sektioner */
+
+.section { /* Gemensam stil för alla sektioner */
+    margin-top: 1rem; /* Avstånd ovanför sektionen */
+} /* Slut på .section */
+
+.section h2 { /* Rubrik i sektioner */
+    border-bottom: 2px solid #D3D3D3; /* Linje under rubriken */
+    padding-bottom: 0.3rem; /* Avstånd till linjen */
+    margin-bottom: 0.8rem; /* Avstånd till innehåll */
+} /* Slut på .section h2 */
+
+.skills ul { /* Lista i skills-sektionen */
+    list-style-type: square; /* Fyrkantiga punkter */
+    padding-left: 1.3rem; /* Indrag från vänster */
+} /* Slut på .skills ul */
+
+.experience .item { /* Varje erfarenhetsblock */
+    margin-bottom: 1rem; /* Avstånd mellan jobb */
+} /* Slut på .experience .item */
+
+/* Footer */ /* Kommentar: stilar för sidfot */
+
+.footer { /* Footer-klass */
+    text-align: center; /* Centrerar text */
+    padding: 1rem; /* Inre utrymme */
+    color: #777; /* Grå textfärg */
+    font-size: 0.9rem; /* Mindre textstorlek */
+    margin-top: 1rem; /* Avstånd ovanför footern */
+} /* Slut på .footer */
